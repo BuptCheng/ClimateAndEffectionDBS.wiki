@@ -95,4 +95,25 @@ body {
 	"userId":"id",
         "timestamp":"time"
      }
+9. PUT /addInsight/modifyDesc
+body {
+	"id":"q123",
+        "desc":"description,
+	"userId":"id",
+        "timestamp":"time"
+     }
+10. POST /addDesc
+body {
+	"id":"q123",
+        "desc":"description,
+	"userId":"id",
+        "timestamp":"time"
+     }
+11./addInsight/getInsight
+12./analysis/getInsightList
+[response]
+
+
+### page description
+1. /welcome/getBrief
 ## Server status def
